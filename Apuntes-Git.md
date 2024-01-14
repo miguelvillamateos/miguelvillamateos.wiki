@@ -19,7 +19,7 @@ sequenceDiagram
 
 `git add` [Añadir contenido de archivos al índice](https://git-scm.com/docs/git-add/es)
 
-`git remove` [Eliminar archivos](https://git-scm.com/docs/git-rm)
+`git rm` [Eliminar archivos](https://git-scm.com/docs/git-rm)
 
 `git mv` [Renombrar archivos](https://git-scm.com/docs/git-mv)
 
