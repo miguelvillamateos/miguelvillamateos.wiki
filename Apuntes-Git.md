@@ -9,7 +9,7 @@ sequenceDiagram
     Untracked->>Staged: Añadir archivos (add)
     Unmodified->>Modified: Editar archivo
     Modified->>Staged: Preparar archivo (stage)
-    Unmodified->>Untracked: Eliminar archivo (remove)
+    Unmodified->>Untracked: Eliminar archivo (rm)
     Staged->>Unmodified: Confirmar archivo (commit)
 ```
 
