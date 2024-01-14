@@ -1,3 +1,4 @@
+## Apuntes Git
 ### Estados de un archivo
 ```mermaid
 sequenceDiagram
@@ -11,3 +12,8 @@ sequenceDiagram
     Unmodified->>Untracked: Eliminar archivo (remove)
     Staged->>Unmodified: Confirmar archivo (commit)
 ```
+
+### Comandos útiles
+`git status` [Mostrar el estado actual del árbol de trabajo](https://git-scm.com/docs/git-status)
+
+`git add` [Añadir contenido de un fichero al índice](https://git-scm.com/docs/git-add/es)
