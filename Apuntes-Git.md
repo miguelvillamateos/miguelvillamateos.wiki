@@ -27,4 +27,4 @@ sequenceDiagram
 
 `git commit` [Confirmar cambios](https://git-scm.com/docs/git-commit/es)
 
-`git commit` [Ver historial de confirmaciones](https://git-scm.com/docs/git-log)
+`git log` [Ver historial de confirmaciones](https://git-scm.com/docs/git-log)
