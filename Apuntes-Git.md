@@ -13,7 +13,16 @@ sequenceDiagram
     Staged->>Unmodified: Confirmar archivo (commit)
 ```
 
-### Comandos útiles
-`git status` [Mostrar el estado actual del árbol de trabajo](https://git-scm.com/docs/git-status)
+### Referencia de comandos habituales
 
-`git add` [Añadir contenido de un fichero al índice](https://git-scm.com/docs/git-add/es)
+`git status` [Mostrar el estado actual del directorio de trabajo](https://git-scm.com/docs/git-status/es)
+
+`git add` [Añadir contenido de archivos al índice](https://git-scm.com/docs/git-add/es)
+
+`git remove` [Eliminar archivos](https://git-scm.com/docs/git-rm)
+
+`git mv` [Renombrar archivos](https://git-scm.com/docs/git-mv)
+
+`git diff` [Ver modificaciones](https://git-scm.com/docs/git-diff/es)
+
+`git commit` [Confirmar cambios](https://git-scm.com/docs/git-commit/es)
