@@ -42,4 +42,4 @@ Puede depender de uno o varios repositorios para la definición del estado de la
 
 ## Capa de presentación
 
-Teniendo en cuenta el estado de uno o varios blocs se muestra una u otra información y gestiona los eventos de entrada del usuario de la aplicación para comunicárselos a uno o varios BLOC
+Teniendo en cuenta el estado de uno o varios _BLOCs_ se muestra una u otra información y gestiona los eventos de entrada del usuario de la aplicación para comunicárselos a uno o varios _BLOCs_
