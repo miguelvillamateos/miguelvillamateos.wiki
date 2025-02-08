@@ -1,2 +1,2 @@
-[Apuntes git](https://github.com/miguelvillamateos/miguelvillamateos/wiki/Apuntes-Git#apuntes-git)
-[Apuntes patrón BLOC](https://github.com/miguelvillamateos/miguelvillamateos/wiki/Apuntes-patr%C3%B3n-BLOC)
+* [Apuntes git](https://github.com/miguelvillamateos/miguelvillamateos/wiki/Apuntes-Git#apuntes-git)
+* [Apuntes patrón BLOC](https://github.com/miguelvillamateos/miguelvillamateos/wiki/Apuntes-patr%C3%B3n-BLOC)
